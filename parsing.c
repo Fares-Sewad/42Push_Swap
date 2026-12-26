@@ -43,7 +43,7 @@ long	ft_atol(const char *nptr)
 	return (reval * nega);
 }
 
-static void	error_output(t_stack *a)
+void	error_output(t_stack *a)
 {
 	free_stack(a);
 	write(2, "Error\n", 6);

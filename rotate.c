@@ -1,3 +1,5 @@
+#include "push_swap.h"
+
 void	rotate(t_stack *lst)
 {
 	t_node	*first;
