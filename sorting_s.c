@@ -36,7 +36,7 @@ void	sb(t_stack *b)
 		return ;
 	swap_(b);
 	write(1, "sb\n", 3);
-}
+}void    rb(t_stack *lst)
 
 void	ss(t_stack *a, t_stack *b)
 {
