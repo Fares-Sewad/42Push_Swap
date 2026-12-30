@@ -55,4 +55,13 @@ void	rra(t_stack *a);
 void	rrb(t_stack *b);
 void	rrr(t_stack *a, t_stack *b);
 
+/* disoreder.c */
+double	compute_disorder(t_stack *a);
+
+/* simple.c */
+void	selection_sort(t_stack *a, t_stack *b);
+void	move_min_to_top(t_stack *a, int pos);
+int		find_min_pos(t_stack *a);
+
+
 #endif
